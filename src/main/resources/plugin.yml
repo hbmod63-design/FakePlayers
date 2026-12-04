@@ -1,0 +1,13 @@
+name: FakePlayers
+main: com.fakeplayers.FakePlayers
+version: 1.0
+api-version: '1.21'
+depend: [ProtocolLib]
+commands:
+  fp:
+    description: FakePlayers main command
+    usage: /fp <create|connect|disconnect|delete|connectall|disconnectall|inventory|command|msg|move>
+    permission: fakeplayers.admin
+permissions:
+  fakeplayers.admin:
+    default: op
